@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dompet Kas, Kelas XII</title>
+<meta name="description" content="Info uang kas Kelas XII 2026/2027">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/ikon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script>try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<header class="kop">
+  <a class="merek" href="#beranda"><img src="/ikon.svg" alt="" width="40" height="40"><span><b>Dompet Kas</b><small>Kelas XII, 2026/2027</small></span></a>
+  <nav class="menu-atas" aria-label="Menu utama"></nav>
+  <div class="alat">
+    <button class="tombol kecil" id="tema" type="button">Mode gelap</button>
+    <a class="tombol kecil" href="#bendahara">Bendahara</a>
+  </div>
+</header>
+<p class="waktu" id="waktu" role="status">Memuat data…</p>
+<main id="isi"></main>
+<nav class="menu-bawah" aria-label="Menu utama"></nav>
+<dialog id="lainnya"></dialog>
+<div id="roti" role="status" aria-live="polite"></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.env
+.env.local
+*.xlsx
+*kunci*.json
+node_modules/
+.vercel
